@@ -1,61 +1,28 @@
-# 🚀 Getting started with Strapi
+# Strapi Local Setup Task
 
-Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
+## Overview
+This project demonstrates the local setup of a Strapi application, running the admin panel, and creating a sample content type as part of the internship task.
 
-### `develop`
+## Steps Followed
+1. Created a Strapi application using `yarn create strapi`
+2. Installed dependencies and ran Strapi locally in development mode
+3. Accessed the admin panel at http://localhost:1338/admin
+4. Created a sample collection type named `BlogPost`
+5. Added a sample content entry
 
-Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
+## Content Type Details
+**BlogPost**
+- Title (Text)
+- Body (Rich Text)
+- Author (Text)
+- Published (Boolean)
 
-```
-npm run develop
-# or
-yarn develop
-```
+## Notes
+- The official Strapi GitHub repository is a monorepo containing source code.
+- For local development with the admin panel, a Strapi application was created using the recommended Strapi approach.
+- This setup was performed on RHEL Linux.
 
-### `start`
+## Output
+Strapi application is running successfully on the local system/VM.
 
-Start your Strapi application with autoReload disabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-start)
-
-```
-npm run start
-# or
-yarn start
-```
-
-### `build`
-
-Build your admin panel. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-build)
-
-```
-npm run build
-# or
-yarn build
-```
-
-## ⚙️ Deployment
-
-Strapi gives you many possible deployment options for your project including [Strapi Cloud](https://cloud.strapi.io). Browse the [deployment section of the documentation](https://docs.strapi.io/dev-docs/deployment) to find the best solution for your use case.
-
-```
-yarn strapi deploy
-```
-
-## 📚 Learn more
-
-- [Resource center](https://strapi.io/resource-center) - Strapi resource center.
-- [Strapi documentation](https://docs.strapi.io) - Official Strapi documentation.
-- [Strapi tutorials](https://strapi.io/tutorials) - List of tutorials made by the core team and the community.
-- [Strapi blog](https://strapi.io/blog) - Official Strapi blog containing articles made by the Strapi team and the community.
-- [Changelog](https://strapi.io/changelog) - Find out about the Strapi product updates, new features and general improvements.
-
-Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/strapi). Your feedback and contributions are welcome!
-
-## ✨ Community
-
-- [Discord](https://discord.strapi.io) - Come chat with the Strapi community including the core team.
-- [Forum](https://forum.strapi.io/) - Place to discuss, ask questions and find answers, show your Strapi project and get feedback or just talk with other Community members.
-- [Awesome Strapi](https://github.com/strapi/awesome-strapi) - A curated list of awesome things related to Strapi.
-
----
-
-<sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+## Loom Video
