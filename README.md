@@ -26,3 +26,4 @@ This project demonstrates the local setup of a Strapi application, running the a
 Strapi application is running successfully on the local system/VM.
 
 ## Loom Video
+https://www.loom.com/share/3fe58b30d63148d4982005f1e7f480c8
